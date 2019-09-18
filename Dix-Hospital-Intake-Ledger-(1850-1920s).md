@@ -1,4 +1,4 @@
-We are analyzing the intake ledger from Dorothea Dix Hospital in Raleigh. The intake ledger starts in 1865 and contains about 7,500 records through the early 1920s. The hospital is permanently closed, all the patients being analyzed have passed away, and these are de-identified data from public records. Currently we are cleaning and processing the OCR data from the physical ledgers and creating variables for historical and epidemiologic analysis.
+We are analyzing the historical intake ledger from Dorothea Dix Hospital in Raleigh. The intake ledger starts in 1865 and contains about 7,500 records through the early 1920s. The hospital is permanently closed, all the patients being analyzed have passed away, and these are de-identified data from public records. Currently we are cleaning and processing the OCR data from the physical ledgers and creating variables for historical and epidemiologic analysis.
 
 ***
 
