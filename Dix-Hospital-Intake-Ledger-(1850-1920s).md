@@ -2,7 +2,7 @@ We are analyzing the intake ledger from Dorothea Dix Hospital in Raleigh. The in
 
 ***
 
-Data were obtained and digitized by a team led by **Robert C. Allen** (the James Logan Godfrey Distinguished Professor of American Studies and Co-Director, Community Histories Workshop at The University of North Carolina at Chapel Hill), and **Sarah Almond** (Program Coordinator, Dorothea Dix Park History Initiative and Assistant Director, Community Histories Workshop at the Center for Urban and Regional Studies, UNC-Chapel Hill). The primary source material was an intake ledger, which has been digitized and de-identified. OCR extraction was conducted by Thomas Burnett, a student at UNC.
+Data were obtained and digitized by a team led by **Robert C. Allen** (the James Logan Godfrey Distinguished Professor of American Studies and Co-Director, Community Histories Workshop at The University of North Carolina at Chapel Hill), and **Sarah Almond** (Program Coordinator, Dorothea Dix Park History Initiative and Assistant Director, Community Histories Workshop at the Center for Urban and Regional Studies, UNC-Chapel Hill). The primary source material was an intake ledger, which has been digitized and de-identified. OCR extraction was conducted by **Thomas Burnett**, a student at UNC. The data cleaning and analysis is being conducted by **Nabarun Dasgupta** at the UNC Injury Prevention Research Center.
 
 
 ***
